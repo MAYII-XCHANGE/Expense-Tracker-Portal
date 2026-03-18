@@ -1,0 +1,139 @@
+.earnings-section {
+  animation: slideInUp 0.4s ease;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 32px;
+  gap: 20px;
+}
+
+.section-header h2 {
+  margin: 0 0 8px 0;
+}
+
+.total-earnings {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.total-earnings strong {
+  color: var(--accent-green);
+  font-size: 1.1rem;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  background: var(--secondary-dark);
+  border: var(--border-glow);
+  border-radius: 12px;
+}
+
+.empty-icon {
+  font-size: 4rem;
+  margin-bottom: 16px;
+}
+
+.empty-state p {
+  color: var(--text-secondary);
+  margin-bottom: 24px;
+}
+
+.earnings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.earning-item {
+  background: var(--secondary-dark);
+  border: var(--border-glow);
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+  animation: slideInUp 0.3s ease backwards;
+}
+
+.earning-item:nth-child(1) {
+  animation-delay: 0.05s;
+}
+.earning-item:nth-child(2) {
+  animation-delay: 0.1s;
+}
+.earning-item:nth-child(3) {
+  animation-delay: 0.15s;
+}
+.earning-item:nth-child(4) {
+  animation-delay: 0.2s;
+}
+
+.earning-item:hover {
+  border-color: var(--accent-green);
+  background: rgba(0, 255, 136, 0.05);
+}
+
+.earning-info {
+  flex: 1;
+}
+
+.month-label {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+}
+
+.earning-amount {
+  margin: 0 20px;
+}
+
+.amount-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--accent-green);
+}
+
+.btn-icon {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: all 0.2s ease;
+  padding: 4px 8px;
+}
+
+.btn-icon:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .section-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .section-header .btn {
+    width: 100%;
+  }
+
+  .earning-item {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .earning-info {
+    flex: 1 100%;
+  }
+
+  .earning-amount {
+    margin: 0;
+  }
+}

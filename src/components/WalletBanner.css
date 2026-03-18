@@ -1,0 +1,162 @@
+.wallet-banner {
+  background: linear-gradient(
+    135deg,
+    rgba(0, 212, 255, 0.1),
+    rgba(179, 68, 255, 0.1)
+  );
+  border-bottom: var(--border-glow);
+  padding: 32px 40px;
+  position: relative;
+  overflow: hidden;
+  margin-left: 280px;
+  transition: margin-left 0.3s ease;
+}
+
+.wallet-banner::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(0, 212, 255, 0.1), transparent);
+  animation: rotate 20s linear infinite;
+  pointer-events: none;
+}
+
+.banner-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+  gap: 40px;
+}
+
+.banner-text h1 {
+  margin-bottom: 8px;
+  font-size: 2rem;
+}
+
+.banner-text p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.banner-stats {
+  display: flex;
+  gap: 20px;
+}
+
+.balance-widget {
+  background: var(--secondary-dark);
+  border: var(--border-glow);
+  border-radius: 12px;
+  padding: 24px;
+  min-width: 300px;
+  backdrop-filter: blur(10px);
+}
+
+.balance-label {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.balance-amount {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  background: linear-gradient(135deg, var(--accent-cyan), var(--accent-purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.balance-amount.positive {
+  color: var(--accent-green);
+  -webkit-text-fill-color: var(--accent-green);
+}
+
+.balance-amount.negative {
+  color: var(--accent-pink);
+  -webkit-text-fill-color: var(--accent-pink);
+}
+
+.balance-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.breakdown-item {
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.breakdown-item.earning {
+  color: var(--accent-green);
+}
+
+.breakdown-item.spending {
+  color: var(--accent-pink);
+}
+
+.banner-accent {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--accent-cyan),
+    transparent
+  );
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .wallet-banner {
+    padding: 24px;
+  }
+
+  .banner-content {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .balance-widget {
+    min-width: unset;
+    width: 100%;
+  }
+
+  .banner-text h1 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .wallet-banner {
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  .balance-amount {
+    font-size: 2rem;
+  }
+
+  .banner-text h1 {
+    font-size: 1.25rem;
+  }
+
+  .balance-widget {
+    padding: 16px;
+  }
+}
