@@ -19,6 +19,8 @@ import {
 
 function Landing({ onNavigate }) {
   const [testimonialIndex, setTestimonialIndex] = useState(0);
+  const footerLinkClass =
+    "text-gray-400 hover:text-emerald-400 transition-colors bg-none border-none cursor-pointer p-0";
 
   // SVG Icon Components moved to src/components/Icons.js
 
@@ -824,22 +826,38 @@ function Landing({ onNavigate }) {
               <h4 className="font-semibold text-white mb-4">Product</h4>
               <ul className="space-y-3 text-sm">
                 <li>
-                  <button className="text-gray-400 hover:text-emerald-400 transition-colors bg-none border-none cursor-pointer p-0">
+                  <button
+                    type="button"
+                    onClick={() => onNavigate("features")}
+                    className={footerLinkClass}
+                  >
                     Features
                   </button>
                 </li>
                 <li>
-                  <button className="text-gray-400 hover:text-emerald-400 transition-colors bg-none border-none cursor-pointer p-0">
+                  <button
+                    type="button"
+                    onClick={() => onNavigate("pricing")}
+                    className={footerLinkClass}
+                  >
                     Pricing
                   </button>
                 </li>
                 <li>
-                  <button className="text-gray-400 hover:text-emerald-400 transition-colors bg-none border-none cursor-pointer p-0">
+                  <button
+                    type="button"
+                    onClick={() => onNavigate("security")}
+                    className={footerLinkClass}
+                  >
                     Security
                   </button>
                 </li>
                 <li>
-                  <button className="text-gray-400 hover:text-emerald-400 transition-colors bg-none border-none cursor-pointer p-0">
+                  <button
+                    type="button"
+                    onClick={() => onNavigate("roadmap")}
+                    className={footerLinkClass}
+                  >
                     Roadmap
                   </button>
                 </li>
@@ -851,22 +869,38 @@ function Landing({ onNavigate }) {
               <h4 className="font-semibold text-white mb-4">Company</h4>
               <ul className="space-y-3 text-sm">
                 <li>
-                  <button className="text-gray-400 hover:text-emerald-400 transition-colors bg-none border-none cursor-pointer p-0">
+                  <button
+                    type="button"
+                    onClick={() => onNavigate("about")}
+                    className={footerLinkClass}
+                  >
                     About
                   </button>
                 </li>
                 <li>
-                  <button className="text-gray-400 hover:text-emerald-400 transition-colors bg-none border-none cursor-pointer p-0">
+                  <button
+                    type="button"
+                    onClick={() => onNavigate("blog")}
+                    className={footerLinkClass}
+                  >
                     Blog
                   </button>
                 </li>
                 <li>
-                  <button className="text-gray-400 hover:text-emerald-400 transition-colors bg-none border-none cursor-pointer p-0">
+                  <button
+                    type="button"
+                    onClick={() => onNavigate("careers")}
+                    className={footerLinkClass}
+                  >
                     Careers
                   </button>
                 </li>
                 <li>
-                  <button className="text-gray-400 hover:text-emerald-400 transition-colors bg-none border-none cursor-pointer p-0">
+                  <button
+                    type="button"
+                    onClick={() => onNavigate("contact")}
+                    className={footerLinkClass}
+                  >
                     Contact
                   </button>
                 </li>
@@ -878,22 +912,38 @@ function Landing({ onNavigate }) {
               <h4 className="font-semibold text-white mb-4">Legal</h4>
               <ul className="space-y-3 text-sm">
                 <li>
-                  <button className="text-gray-400 hover:text-emerald-400 transition-colors bg-none border-none cursor-pointer p-0">
+                  <button
+                    type="button"
+                    onClick={() => onNavigate("privacy")}
+                    className={footerLinkClass}
+                  >
                     Privacy
                   </button>
                 </li>
                 <li>
-                  <button className="text-gray-400 hover:text-emerald-400 transition-colors bg-none border-none cursor-pointer p-0">
+                  <button
+                    type="button"
+                    onClick={() => onNavigate("terms")}
+                    className={footerLinkClass}
+                  >
                     Terms
                   </button>
                 </li>
                 <li>
-                  <button className="text-gray-400 hover:text-emerald-400 transition-colors bg-none border-none cursor-pointer p-0">
+                  <button
+                    type="button"
+                    onClick={() => onNavigate("security")}
+                    className={footerLinkClass}
+                  >
                     Security
                   </button>
                 </li>
                 <li>
-                  <button className="text-gray-400 hover:text-emerald-400 transition-colors bg-none border-none cursor-pointer p-0">
+                  <button
+                    type="button"
+                    onClick={() => onNavigate("support")}
+                    className={footerLinkClass}
+                  >
                     Support
                   </button>
                 </li>
@@ -905,22 +955,38 @@ function Landing({ onNavigate }) {
               <h4 className="font-semibold text-white mb-4">Connect</h4>
               <ul className="space-y-3 text-sm">
                 <li>
-                  <button className="text-gray-400 hover:text-emerald-400 transition-colors bg-none border-none cursor-pointer p-0">
+                  <button
+                    type="button"
+                    onClick={() => onNavigate("twitter")}
+                    className={footerLinkClass}
+                  >
                     Twitter
                   </button>
                 </li>
                 <li>
-                  <button className="text-gray-400 hover:text-emerald-400 transition-colors bg-none border-none cursor-pointer p-0">
+                  <button
+                    type="button"
+                    onClick={() => onNavigate("linkedin")}
+                    className={footerLinkClass}
+                  >
                     LinkedIn
                   </button>
                 </li>
                 <li>
-                  <button className="text-gray-400 hover:text-emerald-400 transition-colors bg-none border-none cursor-pointer p-0">
+                  <button
+                    type="button"
+                    onClick={() => onNavigate("facebook")}
+                    className={footerLinkClass}
+                  >
                     Facebook
                   </button>
                 </li>
                 <li>
-                  <button className="text-gray-400 hover:text-emerald-400 transition-colors bg-none border-none cursor-pointer p-0">
+                  <button
+                    type="button"
+                    onClick={() => onNavigate("instagram")}
+                    className={footerLinkClass}
+                  >
                     Instagram
                   </button>
                 </li>

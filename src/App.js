@@ -5,6 +5,7 @@ import Auth from "./pages/Auth";
 import UserDashboard from "./pages/UserDashboard";
 import AdminDashboard from "./pages/AdminDashboard";
 import OnboardingQuiz from "./pages/OnboardingQuiz";
+import MarketingPage from "./pages/MarketingPage";
 import { useApiData } from "./hooks/useApiData";
 import {
   login,
@@ -140,6 +141,23 @@ function App() {
     () => process.env.REACT_APP_API_BASE_URL || "http://localhost:8080",
     [],
   );
+  const marketingPages = new Set([
+    "features",
+    "pricing",
+    "security",
+    "roadmap",
+    "about",
+    "blog",
+    "careers",
+    "contact",
+    "privacy",
+    "terms",
+    "support",
+    "twitter",
+    "linkedin",
+    "facebook",
+    "instagram",
+  ]);
 
   const routeAfterAuth = (normalizedUser) => {
     if (!normalizedUser) return;
@@ -495,6 +513,9 @@ function App() {
       <Toaster position="top-right" />
       {currentPage === "landing" && <Landing onNavigate={setCurrentPage} />}
       {currentPage === "auth" && <Auth onNavigate={setCurrentPage} />}
+      {marketingPages.has(currentPage) && (
+        <MarketingPage pageKey={currentPage} onNavigate={setCurrentPage} />
+      )}
       {currentPage === "onboarding" && (
         <OnboardingQuiz onComplete={handleOnboardingComplete} />
       )}
